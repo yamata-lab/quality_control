@@ -1,0 +1,12 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Файлы IDE (например, для VS Code или PyCharm)
+.vscode/
+.idea/
